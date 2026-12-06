@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chef+ — Recettes en français, anglais et arabe</title>
+  <meta name="description" content="Chef+ : 453 recettes vérifiées en français, anglais et arabe, dont 54 recettes algériennes de 33 wilayas. Sans porc.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo">🍳</span>
+      <div>
+        <h1>Chef+</h1>
+        <p>Le goût du monde, à vos mains</p>
+      </div>
+    </div>
+    <div class="lang" role="group" aria-label="Langue">
+      <button id="lang-fr" class="active" type="button">Français</button>
+      <button id="lang-ar" type="button">العربية</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2 id="hero-title">453 recettes vérifiées</h2>
+      <p id="hero-sub">Français, anglais et arabe — dont 54 recettes algériennes de 33 wilayas. Sans porc.</p>
+      <div class="search-row">
+        <input id="search" type="search" placeholder="Rechercher une recette… ex. couscous, chorba, tajine" autocomplete="off">
+        <button id="fav-only" type="button" aria-pressed="false">♥ Favoris</button>
+      </div>
+      <div id="categories" class="chips" aria-label="Catégories"></div>
+      <p id="count" class="count"></p>
+    </section>
+
+    <section id="grid" class="grid" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>Aucune recette trouvée. Essayez un autre mot.</p>
+  </main>
+
+  <dialog id="detail">
+    <button id="close" type="button" aria-label="Fermer">✕</button>
+    <div id="detail-body"></div>
+  </dialog>
+
+  <footer>
+    <p>Chef+ — open source, licence MIT. Données : <code>data/recipes.json</code> — 453 recettes.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
